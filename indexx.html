@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Personal Website</title>
+
+    <style>
+        body {
+            background-color: pink;
+            font-family: cursive;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .box {
+            background-color: white;
+            padding: 30px;
+            margin: auto;
+            width: 350px;
+            border-radius: 15px;
+        }
+
+        button {
+            background-color:blue;
+            color: white;
+            padding: 10px 15px;
+            margin: 8px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        #info {
+            margin-top: 20px;
+            color: navy;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+
+    <h1>My Website</h1>
+    <p>Welcome to my personal page!</p>
+
+    <button onclick="show('hobbies')">My Hobbies</button>
+
+    <button onclick="show('course')">My Course</button>
+
+    <button onclick="show('about')">About Me</button>
+
+    <h3 id="info">Click a button to know more!</h3>
+
+</div>
+
+<script>
+function show(type) {
+
+    if(type == "hobbies") {
+        document.getElementById("info").innerHTML =
+        "My Hobbies: Dancing, Music and Travelling";
+    }
+
+    else if(type == "course") {
+        document.getElementById("info").innerHTML =
+        "My Course: B.Tech Computer Science";
+    }
+
+    else {
+        document.getElementById("info").innerHTML =
+        "I am a student interested in technology!";
+    }
+
+}
+</script>
+
+</body>
+</html>
